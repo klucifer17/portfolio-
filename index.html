@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Keerthi Prakash T | AI & Data Science Engineer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --primary:#2563eb;
+  --accent:#38bdf8;
+  --dark:#0f172a;
+  --gray:#475569;
+  --light:#f8fafc;
+}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif}
+body{background:var(--light);color:var(--dark);line-height:1.75}
+
+/* NAV */
+header{
+  position:fixed;top:0;width:100%;
+  background:rgba(255,255,255,.95);
+  backdrop-filter:blur(10px);
+  box-shadow:0 8px 25px rgba(0,0,0,.08);
+  z-index:1000
+}
+nav{
+  max-width:1200px;margin:auto;
+  padding:1rem 1.5rem;
+  display:flex;justify-content:space-between;align-items:center
+}
+nav h1{color:var(--primary);font-size:1.3rem;font-weight:700}
+nav ul{display:flex;gap:1.4rem;list-style:none}
+nav a{text-decoration:none;color:var(--dark);font-weight:500}
+
+/* SECTIONS */
+section{padding:90px 20px;max-width:1200px;margin:auto}
+h2{margin-bottom:1rem;font-size:2.1rem}
+p{color:var(--gray)}
+
+/* HERO */
+.hero{
+  min-height:100vh;
+  display:grid;
+  grid-template-columns:1.2fr 1fr;
+  gap:3rem;
+  align-items:center;
+  padding-top:130px
+}
+.hero-text h2{font-size:3rem}
+.hero-text span{color:var(--primary)}
+.hero-text p{margin:1.2rem 0;max-width:720px}
+.hero-stats{
+  display:flex;gap:2rem;margin:1.2rem 0;flex-wrap:wrap
+}
+.stat{
+  background:#fff;padding:1rem 1.2rem;
+  border-radius:12px;
+  box-shadow:0 10px 25px rgba(0,0,0,.08)
+}
+.stat strong{color:var(--primary)}
+.btn{
+  display:inline-block;padding:13px 30px;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  color:#fff;border-radius:30px;
+  text-decoration:none;font-weight:600
+}
+
+/* IMAGE – FIXED */
+.hero-img{
+  width:340px;
+  height:340px;
+  border-radius:50%;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  padding:8px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  animation:float 3s ease-in-out infinite;
+  margin:auto;
+  box-shadow:0 25px 60px rgba(37,99,235,.35);
+}
+.hero-img img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  border-radius:50%;
+  background:#fff;
+}
+@keyframes float{50%{transform:translateY(-14px)}}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:1.8rem;margin-top:1.5rem
+}
+.card{
+  background:#fff;padding:1.9rem;
+  border-radius:18px;
+  box-shadow:0 15px 40px rgba(0,0,0,.1);
+  transition:.3s
+}
+.card:hover{transform:translateY(-6px)}
+.card h3{margin-bottom:.6rem}
+.card ul{padding-left:1.1rem;margin-top:.6rem}
+.card li{margin-bottom:.4rem}
+.card a{
+  display:inline-block;margin-top:.8rem;
+  color:var(--primary);text-decoration:none;font-weight:600
+}
+
+/* CONTACT */
+.contact-box{
+  max-width:650px;margin:auto;
+  background:#fff;padding:2rem;
+  border-radius:18px;
+  box-shadow:0 15px 40px rgba(0,0,0,.1)
+}
+input,textarea{
+  width:100%;padding:13px;margin:8px 0;
+  border-radius:10px;border:1px solid #cbd5e1;
+  font-size:.95rem
+}
+textarea{resize:none;height:130px}
+
+/* FOOTER */
+footer{text-align:center;padding:2rem;color:var(--gray)}
+
+/* ANIMATION */
+.reveal{opacity:0;transform:translateY(40px);transition:.9s}
+.reveal.active{opacity:1;transform:none}
+
+/* MOBILE */
+@media(max-width:900px){
+  .hero{grid-template-columns:1fr;text-align:center}
+  nav ul{display:none}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<h1>Keerthi Prakash T</h1>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#certifications">Certifications</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+<div class="hero-text reveal">
+<h2>Hi, I'm <span id="typing"></span></h2>
+<p>
+AI & Data Science Engineer skilled in Python, SQL, Machine Learning,
+and Business Analytics. Passionate about turning data into
+real-world, scalable solutions.
+</p>
+
+<div class="hero-stats">
+<div class="stat"><strong>10+</strong><br>Projects</div>
+<div class="stat"><strong>3+</strong><br>Internships</div>
+<div class="stat"><strong>AI & DS</strong><br>B.Tech</div>
+</div>
+
+<a class="btn" href="#contact">Contact Me</a>
+</div>
+
+<div class="hero-img reveal">
+  <img src="assets/profile.png" alt="Keerthi Prakash T">
+</div>
+</section>
+
+<!-- SUMMARY -->
+<section id="summary" class="reveal">
+<h2>Professional Summary</h2>
+<p>
+Highly motivated AI & Data Science Engineer with hands-on experience in
+data analytics, machine learning, automation, and reporting systems.
+Strong foundation in Python, SQL, and business intelligence tools.
+</p>
+<p>
+Experienced in working with real-world datasets, predictive modeling,
+deep learning techniques, and data visualization to deliver meaningful insights.
+Actively seeking roles in Data Analytics, Data Science, or Software Engineering.
+</p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="reveal">
+<h2>Technical Skills</h2>
+<div class="grid">
+<div class="card">Python (Pandas, NumPy)</div>
+<div class="card">SQL & Data Extraction</div>
+<div class="card">Advanced Excel & Dashboards</div>
+<div class="card">Machine Learning</div>
+<div class="card">Data Visualization</div>
+<div class="card">Business Analytics</div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="reveal">
+<h2>Projects</h2>
+<div class="grid">
+
+<div class="card">
+<h3>Football Game Score Management App</h3>
+<p>
+Responsive web app to manage football matches, teams, and live scores.
+</p>
+<ul>
+<li>Live score tracking</li>
+<li>Mobile-first UI</li>
+<li>GitHub Pages deployment</li>
+</ul>
+<a href="https://klucifer17.github.io/keerthi-portfolio/" target="_blank">🚀 Live App</a><br>
+<a href="https://github.com/klucifer17/keerthi-portfolio" target="_blank">💻 Source Code</a>
+</div>
+
+<div class="card">
+<h3>Skin Disease Detection</h3>
+<p>Deep learning-based medical image classification system.</p>
+</div>
+
+<div class="card">
+<h3>Semiconductor Yield Prediction</h3>
+<p>ML models for yield prediction using feature engineering.</p>
+</div>
+
+<div class="card">
+<h3>Smart Daily Report Automation</h3>
+<p>AI-powered automated analytics reporting system.</p>
+</div>
+
+</div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications" class="reveal">
+<h2>Certifications & Training</h2>
+<div class="grid">
+
+<div class="card">
+<h3>Business Analytics with Excel</h3>
+<a href="https://github.com/klucifer17/certificates" target="_blank">📜 View Certificate</a>
+</div>
+
+<div class="card">
+<h3>Networking Internship – Kaashiv InfoTech</h3>
+<a href="https://github.com/klucifer17/certificates" target="_blank">📜 View Certificate</a>
+</div>
+
+<div class="card">
+<h3>Data Science Internship – Corizo</h3>
+<a href="https://github.com/klucifer17/certificates" target="_blank">📜 View Certificate</a>
+</div>
+
+<div class="card">
+<h3>Data Analytics Training – AccioJob</h3>
+<a href="https://github.com/klucifer17/certificates" target="_blank">📜 View Proof</a>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="reveal">
+<h2>Contact Me</h2>
+<div class="contact-box">
+<input id="name" placeholder="Your Name">
+<input id="email" type="email" placeholder="Your Email">
+<textarea id="message" placeholder="Your Message"></textarea>
+<button class="btn" onclick="sendMail()">Send Message</button>
+</div>
+</section>
+
+<footer>
+© 2026 Keerthi Prakash T |
+<a href="https://github.com/klucifer17" target="_blank">GitHub</a>
+</footer>
+
+<script>
+const text="Keerthi Prakash T";
+let i=0;
+(function type(){
+ if(i<text.length){
+  document.getElementById("typing").innerHTML+=text[i++];
+  setTimeout(type,110);
+ }
+})();
+
+function reveal(){
+ document.querySelectorAll(".reveal").forEach(el=>{
+  if(el.getBoundingClientRect().top<window.innerHeight-100)
+   el.classList.add("active");
+ });
+}
+window.addEventListener("scroll",reveal);
+reveal();
+
+function sendMail(){
+ const name=document.getElementById("name").value.trim();
+ const email=document.getElementById("email").value.trim();
+ const msg=document.getElementById("message").value.trim();
+ if(!name||!email||!msg){alert("Please fill all fields");return;}
+ window.location.href=
+ `mailto:keerthiprakash.kp33@gmail.com?subject=Portfolio Contact - ${name}&body=Email: ${email}%0A%0A${msg}`;
+}
+</script>
+
+</body>
+</html>
